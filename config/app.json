@@ -1,6 +1,9 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Z.ai Ai Chatbot",
+  "packageName": "com.apk.zaiaichatbot",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "file_manager",
+    "wake_lock"
+  ]
 }
